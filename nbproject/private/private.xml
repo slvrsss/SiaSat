@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/panels/HasilStudiPanel.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/panels/MataKuliahPanel.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/LoginFrame.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/panels/PresensiDosenPanel.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/dao/MataKuliahDao.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/dao/MahasiswaDao.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/panels/TranskripPanel.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/panels/PresensiPanel.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/model/Dosen.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/panels/AdminKrsDetailPanel.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/panels/BerandaPanel.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/panels/JadwalPanel.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/dao/DosenDao.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/dao/NilaiDao.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/model/MataKuliah.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/panels/DosenMatakuliahPanel.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/model/Nilai.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/config/DBConnection.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/panels/DosenHasilStudiPanel.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/model/Mahasiswa.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/MainFrame.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/panels/JadwalMengajarPanel.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/Main.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/dao/JadwalDao.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/components/SidebarButton.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/panels/DosenTranskripPanel.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/panels/AdminKrsMahasiswaPanel.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/panels/AdminMatakuliahPanel.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/model/Jadwal.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/UserSelectionFrame.java</file>
+            <file>file:/D:/Project/Codeblock%20&amp;%20VSCode/672024074/Java/SiaSat/src/siasat/ui/panels/AdminBerandaPanel.java</file>
+        </group>
+    </open-files>
+</project-private>
